@@ -1,4 +1,0 @@
-openpyxl
-pwinput
-rich
-pyfiglet
