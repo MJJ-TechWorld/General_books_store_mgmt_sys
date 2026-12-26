@@ -55,9 +55,7 @@ Additional books and genres can also be added through the application.
 - 🐍 **Python**
 - 📊 **OpenPyXL**
 - 🎨 **Rich**
-- 🌈 **Colorama**
 - 🔤 **PyFiglet**
-- 😊 **Emoji**
 - 📄 **CSV**
 
 ---
@@ -108,7 +106,7 @@ Install the dependencies using:
 
 Go to:
 
-**Main Portal → Enterprise Management → Director Corner → Employee Registration**
+**Main Portal → Enterprise Management → Director Corner → Add New Employee**
 
 An **Employee ID** and **verification code** are generated.
 
@@ -202,6 +200,8 @@ Access can be granted or revoked according to the employee's responsibilities.
 
 The application uses local files to store its data.
 
+Files other than BOOKS_DATA.xlsx are created automatically on the first run if they don't already exist.
+
 | File | Purpose |
 |---|---|
 | 📚 `BOOKS_DATA.xlsx` | Preloaded book database containing 100 unique books |
@@ -247,7 +247,6 @@ Employee registration → Access management → Sales/store records → Activity
     General_books_store_mgmt_sys/
     │
     ├── 📄 main.py
-    ├── 📄 function_utils.py
     ├── 📚 BOOKS_DATA.xlsx
     ├── 📄 requirements.txt
     ├── 📄 .gitignore
